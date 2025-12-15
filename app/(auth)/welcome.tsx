@@ -55,7 +55,11 @@ const OnBoardingScreen = () => {
           </View>
         ))}
       </Swiper>
-      <LinearGradient colors={["#E79040", "#E15B88"]} className="w-11/12 my-4">
+      <LinearGradient
+        colors={["#E79040", "#E15B88"]}
+        className="w-11/12 my-4"
+        style={{ borderRadius: 16 }}
+      >
         <TouchableOpacity
           className="items-center justify-center px-3 py-4 "
           onPress={() =>
@@ -64,7 +68,7 @@ const OnBoardingScreen = () => {
               : swiperRef.current?.scrollBy(1)
           }
         >
-          <Text className="font-semibold text-center text-white">
+          <Text className="text-lg font-semibold text-center text-white">
             {isLastIndex ? "Next" : "Continue"}
           </Text>
         </TouchableOpacity>

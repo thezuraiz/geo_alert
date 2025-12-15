@@ -17,3 +17,48 @@ export const onboarding = [
     image: img2,
   },
 ];
+
+export const homeData = [
+  {
+    icon: "soup",
+    title: "Grocery Food",
+    description: "Pick up almond milk, frozen berries, and protein powder.",
+    distance: "0.5 m",
+    enabled: true,
+  },
+  {
+    icon: "home",
+    title: "Home",
+    description: "Take out the recycling bins and water the plants.",
+    distance: "0.5 m",
+    enabled: true,
+  },
+  {
+    icon: "gym",
+    title: "Gym",
+    description: "Don't forget your lifting straps.",
+    distance: "0.5 m",
+    enabled: true,
+  },
+  {
+    icon: "soup",
+    title: "Grocery Food",
+    description: "Pick up almond milk, frozen berries, and protein powder.",
+    distance: "0.5 m",
+    enabled: false,
+  },
+  {
+    icon: "soup",
+    title: "Grocery Food",
+    description: "Pick up almond milk, frozen berries, and protein powder.",
+    distance: "0.5 m",
+    enabled: false,
+  },
+  {
+    icon: "soup",
+    title: "Grocery Food",
+    description: "Pick up almond milk, frozen berries, and protein powder.",
+    distance: "0.5 m",
+    enabled: false,
+  },
+];
