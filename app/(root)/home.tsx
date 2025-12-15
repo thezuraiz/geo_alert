@@ -1,6 +1,7 @@
 import HomeCard from "@/components/Home-Card";
 import { homeData } from "@/constants";
 import { LinearGradient } from "expo-linear-gradient";
+import { router } from "expo-router";
 import { Add, Setting2 } from "iconsax-react-nativejs";
 import React from "react";
 import {
@@ -25,17 +26,24 @@ const HomeScreen = () => {
               Welcome to Back
             </Text>
           </View>
-          <TouchableOpacity className=" rounded-full bg-[#344054] p-2.5">
+          <TouchableOpacity
+            className=" rounded-full bg-[#344054] p-2.5"
+            onPress={() => router.navigate("/(root)/settings")}
+          >
             <Setting2 size="24" color="white" />
           </TouchableOpacity>
         </View>
         {/* Body */}
         <FlatList
+          ListFooterComponent={() => <View className="mt-20" />}
           className="mx-1 mt-5"
           data={homeData}
           renderItem={({ item }) => <HomeCard item={item} />}
         />
-        <TouchableOpacity className="p-3 bg-[#e47664] rounded-full flex items-center justify-center absolute bottom-10 right-5">
+        <TouchableOpacity
+          className="p-3 bg-[#e47664] rounded-full flex items-center justify-center absolute bottom-10 right-5"
+          onPress={() => router.navigate("/add_new_place")}
+        >
           <Add size="32" color="white" />
         </TouchableOpacity>
       </SafeAreaView>

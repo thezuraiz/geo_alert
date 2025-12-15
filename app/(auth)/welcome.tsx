@@ -29,7 +29,7 @@ const OnBoardingScreen = () => {
         }
         activeDot={
           <View
-            className={`h-[4px] w-[32px] mx-1 bg-[#0286FF] rounded-full`}
+            className={`h-[4px] w-[32px] mx-1 bg-[#e47664] rounded-full`}
           ></View>
         }
         onIndexChanged={(index) => setActiveIndex(index)}
